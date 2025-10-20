@@ -1,14 +1,18 @@
-// import static org.junit.jupiter.api.Assertions.assertEquals;
-
-// import org.junit.jupiter.api.Test;
+import java.util.Scanner;
 
 public class Main {
-  public static void main(String[] args) {
-    System.out.println("Hello world!");
-  }
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
-  // @Test
-  // void addition() {
-  //     assertEquals(2, 1 + 1);
-  // }
+        System.out.print("Podaj pierwszą liczbę (a): ");
+        int a = scanner.nextInt();
+
+        System.out.print("Podaj drugą liczbę (b): ");
+        int b = scanner.nextInt();
+
+        int suma = a + b;
+        System.out.println("Suma liczb " + a + " i " + b + " wynosi: " + suma);
+
+        scanner.close();
+    }
 }
